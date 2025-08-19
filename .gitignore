@@ -1,0 +1,15 @@
+# Node
+node_modules/
+npm-debug.log*
+.env
+
+# Vite build
+frontend/dist/
+frontend/.vite/
+
+# Logs
+logs
+*.log
+
+# Docker local data (if you mounted a host folder)
+.docker/
